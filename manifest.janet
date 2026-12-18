@@ -9,5 +9,4 @@
    :languages ["dockerfile"]
    :extensions {"dockerfile" ["dockerfile"]}
    :filenames {"dockerfile" ["Dockerfile" "dockerfile"]}
-   :lsp {"dockerfile" {:single-file true}}
    :capabilities [:process-execution :editor-access]})
